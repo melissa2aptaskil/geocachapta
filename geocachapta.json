@@ -1,6 +1,6 @@
 {
   "version": "2.3",
-  "timestamp": "2026-12-08T10:14:46.391Z",
+  "timestamp": "2026-12-08T12:35:53.588Z",
   "name": "BALADE Seneffe",
   "commune": "Seneffe",
   "location": "Seneffe",
@@ -9,8 +9,8 @@
       "id": "1796720643958.9795",
       "name": "Bureau digital",
       "coords": {
-        "latitude": 50.51087982538052,
-        "longitude": 4.26739357570847
+        "latitude": 50.51102268234427,
+        "longitude": 4.267232805536002
       },
       "radius": 1,
       "contents": [
@@ -22,7 +22,7 @@
       ],
       "hint": "Au 1er étage",
       "isUnlocked": false,
-      "preventSimulation": false,
+      "preventSimulation": true,
       "password": "",
       "validationMode": "geo",
       "isHidden": false,
@@ -44,8 +44,8 @@
       "id": "1796720750032.562",
       "name": "Cafetaria",
       "coords": {
-        "latitude": 50.5108798662787,
-        "longitude": 4.267393514246713
+        "latitude": 50.51088153411948,
+        "longitude": 4.26716559988453
       },
       "radius": 1,
       "contents": [
@@ -60,7 +60,31 @@
       "preventSimulation": true,
       "password": "1234",
       "validationMode": "both",
-      "isHidden": true,
+      "isHidden": false,
+      "isFinal": false,
+      "dependencyIds": []
+    },
+    {
+      "id": "1796727110680.7231",
+      "name": "Bureau de Nabou",
+      "coords": {
+        "latitude": 50.51099168317911,
+        "longitude": 4.266988212588365
+      },
+      "radius": 10,
+      "contents": [
+        {
+          "id": "1796727110680.5674",
+          "type": "text",
+          "data": "Bravo !"
+        }
+      ],
+      "hint": "",
+      "isUnlocked": false,
+      "preventSimulation": true,
+      "password": "",
+      "validationMode": "geo",
+      "isHidden": false,
       "isFinal": false,
       "dependencyIds": []
     }
@@ -71,20 +95,20 @@
     "submissionInstruction": "",
     "nuageToken": "",
     "nuagePassword": "",
-    "hostedJsonUrl": "http://cdn.jsdelivr.net/gh/melissa2aptaskil/geocachapta/geocachapta.json",
+    "hostedJsonUrl": "",
     "welcomeInstruction": "",
     "overlay": null,
     "features": {
-      "showCompass": true,
+      "showCompass": false,
       "showNavAid": true,
       "showNavigationGuide": false,
       "showCaching": true,
       "showFileUpload": true,
       "showMapLayers": true,
       "showDiscoveryReport": false,
-      "showZoomControls": true,
+      "showZoomControls": false,
       "showAutoCenter": true,
-      "showBirdEyeView": true,
+      "showBirdEyeView": false,
       "showElevationProfile": false,
       "timerDuration": 0
     }
