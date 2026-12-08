@@ -1,6 +1,6 @@
 {
   "version": "2.3",
-  "timestamp": "2026-12-08T09:35:24.141Z",
+  "timestamp": "2026-12-08T10:14:46.391Z",
   "name": "BALADE Seneffe",
   "commune": "Seneffe",
   "location": "Seneffe",
@@ -9,8 +9,8 @@
       "id": "1796720643958.9795",
       "name": "Bureau digital",
       "coords": {
-        "latitude": 50.51088143694208,
-        "longitude": 4.267376848114433
+        "latitude": 50.51087982538052,
+        "longitude": 4.26739357570847
       },
       "radius": 1,
       "contents": [
@@ -38,15 +38,14 @@
         "explanation": "Melissa est technopédagogue",
         "nextHint": "Dans un autre couloir",
         "required": true
-      },
-      "quizSolved": false
+      }
     },
     {
       "id": "1796720750032.562",
       "name": "Cafetaria",
       "coords": {
-        "latitude": 50.510881336946724,
-        "longitude": 4.267379102133595
+        "latitude": 50.5108798662787,
+        "longitude": 4.267393514246713
       },
       "radius": 1,
       "contents": [
@@ -61,10 +60,9 @@
       "preventSimulation": true,
       "password": "1234",
       "validationMode": "both",
-      "isHidden": false,
+      "isHidden": true,
       "isFinal": false,
-      "dependencyIds": [],
-      "quizSolved": false
+      "dependencyIds": []
     }
   ],
   "config": {
@@ -73,20 +71,20 @@
     "submissionInstruction": "",
     "nuageToken": "",
     "nuagePassword": "",
-    "hostedJsonUrl": "",
+    "hostedJsonUrl": "http://cdn.jsdelivr.net/gh/melissa2aptaskil/geocachapta/geocachapta.json",
     "welcomeInstruction": "",
     "overlay": null,
     "features": {
-      "showCompass": false,
+      "showCompass": true,
       "showNavAid": true,
       "showNavigationGuide": false,
       "showCaching": true,
       "showFileUpload": true,
       "showMapLayers": true,
       "showDiscoveryReport": false,
-      "showZoomControls": false,
+      "showZoomControls": true,
       "showAutoCenter": true,
-      "showBirdEyeView": false,
+      "showBirdEyeView": true,
       "showElevationProfile": false,
       "timerDuration": 0
     }
